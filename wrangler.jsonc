@@ -25,11 +25,11 @@
         "ENVIRONMENT": "staging",
         "BASE_URL": "https://staging.duysun.com",
         "EMAIL_FROM": "Duysun Staging <noreply@staging.duysun.com>",
-        "TURNSTILE_SITE_KEY": "REPLACE_WITH_STAGING_SITE_KEY",
+        "TURNSTILE_SITE_KEY": "0x4AAAAAAGzLo6PTTOsAj9gC",
         "TRUST_THRESHOLD": "5"
       },
       "d1_databases": [
-        { "binding": "DB", "database_name": "duysun-staging", "database_id": "REPLACE_WITH_STAGING_D1_ID", "migrations_dir": "migrations" }
+        { "binding": "DB", "database_name": "duysun-staging", "database_id": "141caef5-0da9-48d0-8c48-6d176012d7e2", "migrations_dir": "migrations" }
       ]
     },
     "production": {
@@ -39,11 +39,11 @@
         "ENVIRONMENT": "production",
         "BASE_URL": "https://duysun.com",
         "EMAIL_FROM": "Duysun <noreply@duysun.com>",
-        "TURNSTILE_SITE_KEY": "REPLACE_WITH_PRODUCTION_SITE_KEY",
+        "TURNSTILE_SITE_KEY": "0x4AAAAAAGzLrBdTVvrsHN-0",
         "TRUST_THRESHOLD": "5"
       },
       "d1_databases": [
-        { "binding": "DB", "database_name": "duysun-production", "database_id": "REPLACE_WITH_PRODUCTION_D1_ID", "migrations_dir": "migrations" }
+        { "binding": "DB", "database_name": "duysun-production", "database_id": "05821290-61fd-45f5-96bc-b9d998767ca1", "migrations_dir": "migrations" }
       ]
     }
   }
