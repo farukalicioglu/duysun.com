@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#19191A" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="1400" fill="#29292B"/>
+  <circle cx="1260" cy="80" r="240" fill="#4F91B8" opacity="0.06"/>
+  <circle cx="95" cy="1360" r="285" fill="#70B3A5" opacity="0.06"/>
+
+  <g font-family="Inter, SF Pro Display, Helvetica Neue, Arial, sans-serif">
+    <text x="90" y="110" fill="#F1DEB3" font-size="24" font-weight="600" letter-spacing="6">ATOM</text>
+    <text x="90" y="176" fill="#FFFFFF" font-size="52" font-weight="700">Renk Paleti</text>
+    <text x="90" y="220" fill="#A8A8A9" font-size="20">Görselden seçilen 8 ana ve vurgu rengi</text>
+
+    <g transform="translate(90 350)" filter="url(#shadow)">
+      <rect width="1220" height="456" rx="30" fill="#343436"/>
+
+      <g transform="translate(24 24)">
+        <rect width="293" height="408" rx="20" fill="#333334"/>
+        <text x="24" y="337" fill="#FFFFFF" font-size="22" font-weight="600">Kömür</text>
+        <text x="24" y="374" fill="#B7B7B8" font-size="18" letter-spacing="2">#333334</text>
+      </g>
+
+      <g transform="translate(325 24)">
+        <rect width="293" height="408" rx="20" fill="#424246"/>
+        <text x="24" y="337" fill="#FFFFFF" font-size="22" font-weight="600">Grafit</text>
+        <text x="24" y="374" fill="#C9C9CA" font-size="18" letter-spacing="2">#424246</text>
+      </g>
+
+      <g transform="translate(626 24)">
+        <rect width="269" height="196" rx="20" fill="#70B3A5"/>
+        <text x="20" y="132" fill="#19332F" font-size="20" font-weight="700">Turkuaz</text>
+        <text x="20" y="166" fill="#274B44" font-size="17" letter-spacing="2">#70B3A5</text>
+      </g>
+
+      <g transform="translate(903 24)">
+        <rect width="269" height="196" rx="20" fill="#4F91B8"/>
+        <text x="20" y="132" fill="#132A38" font-size="20" font-weight="700">Atom Mavisi</text>
+        <text x="20" y="166" fill="#1D3E51" font-size="17" letter-spacing="2">#4F91B8</text>
+      </g>
+
+      <g transform="translate(626 236)">
+        <rect width="126" height="196" rx="20" fill="#D99A2B"/>
+        <text x="16" y="132" fill="#3B2708" font-size="18" font-weight="700">Kehribar</text>
+        <text x="16" y="166" fill="#573A0B" font-size="14" letter-spacing="1">#D99A2B</text>
+      </g>
+
+      <g transform="translate(760 236)">
+        <rect width="126" height="196" rx="20" fill="#FFD35A"/>
+        <text x="16" y="132" fill="#44360A" font-size="18" font-weight="700">Sarı</text>
+        <text x="16" y="166" fill="#5B480D" font-size="14" letter-spacing="1">#FFD35A</text>
+      </g>
+
+      <g transform="translate(894 236)">
+        <rect width="126" height="196" rx="20" fill="#B94F2D"/>
+        <text x="16" y="132" fill="#FFFFFF" font-size="18" font-weight="700">Turuncu</text>
+        <text x="16" y="166" fill="#F7D2C5" font-size="14" letter-spacing="1">#B94F2D</text>
+      </g>
+
+      <g transform="translate(1028 236)">
+        <rect width="144" height="196" rx="20" fill="#F1DEB3"/>
+        <text x="16" y="132" fill="#41371F" font-size="18" font-weight="700">Krem</text>
+        <text x="16" y="166" fill="#5C4E2C" font-size="14" letter-spacing="1">#F1DEB3</text>
+      </g>
+    </g>
+
+    <text x="90" y="900" fill="#77777A" font-size="17">Ana zemin</text>
+    <line x1="198" y1="894" x2="295" y2="894" stroke="#555558" stroke-width="2"/>
+    <text x="315" y="900" fill="#77777A" font-size="17">Arayüz yüzeyi</text>
+    <line x1="460" y1="894" x2="557" y2="894" stroke="#555558" stroke-width="2"/>
+    <text x="577" y="900" fill="#77777A" font-size="17">Soğuk vurgular</text>
+    <line x1="727" y1="894" x2="824" y2="894" stroke="#555558" stroke-width="2"/>
+    <text x="844" y="900" fill="#77777A" font-size="17">Sıcak vurgular</text>
+
+    <g transform="translate(90 1030)">
+      <rect width="152.5" height="150" rx="18" fill="#333334"/>
+      <rect x="152.5" width="152.5" height="150" fill="#424246"/>
+      <rect x="305" width="152.5" height="150" fill="#70B3A5"/>
+      <rect x="457.5" width="152.5" height="150" fill="#4F91B8"/>
+      <rect x="610" width="152.5" height="150" fill="#D99A2B"/>
+      <rect x="762.5" width="152.5" height="150" fill="#FFD35A"/>
+      <rect x="915" width="152.5" height="150" fill="#B94F2D"/>
+      <rect x="1067.5" width="152.5" height="150" rx="18" fill="#F1DEB3"/>
+    </g>
+    <text x="90" y="1265" fill="#8E8E91" font-size="18">Koyu teknoloji arayüzleri için dengeli, sıcak–soğuk vurgu paleti</text>
+  </g>
+</svg>
